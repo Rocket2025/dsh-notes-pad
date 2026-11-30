@@ -1,5 +1,5 @@
 {
-  "name": "dsh-quick-notes",
+  "name": "dsh-notes-pad",
   "version": "1.0.0",
   "description": "Adds a Quick notes entry to the DSH left sidebar: an auto-saving scratchpad that keeps its text in the current browser, with copy and two-step clear.",
   "type": "module",
@@ -7,11 +7,11 @@
   "author": "Rocket2025",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Rocket2025/dsh-quick-notes.git"
+    "url": "git+https://github.com/Rocket2025/dsh-notes-pad.git"
   },
-  "homepage": "https://github.com/Rocket2025/dsh-quick-notes#readme",
+  "homepage": "https://github.com/Rocket2025/dsh-notes-pad#readme",
   "bugs": {
-    "url": "https://github.com/Rocket2025/dsh-quick-notes/issues"
+    "url": "https://github.com/Rocket2025/dsh-notes-pad/issues"
   },
   "keywords": [
     "dsh",

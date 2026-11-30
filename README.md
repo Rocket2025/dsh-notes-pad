@@ -33,7 +33,7 @@ action with the folder's absolute path does the same thing.
 **From npm** (once the package is published):
 
 ```sh
-dsh plugin add dsh-quick-notes
+dsh plugin add dsh-notes-pad
 ```
 
 Reload the page afterwards. A note icon appears in the left sidebar; select it to open the panel.

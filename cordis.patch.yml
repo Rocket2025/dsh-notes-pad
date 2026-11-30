@@ -3,4 +3,4 @@
 # ./client.js as the browser half, which adds the sidebar entry and its panel.
 - insert:
     - id: quick-notes
-      name: 'dsh-quick-notes'
+      name: 'dsh-notes-pad'
