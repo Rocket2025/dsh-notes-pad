@@ -1,0 +1,64 @@
+{
+  "name": "dsh-quick-notes",
+  "version": "1.0.0",
+  "description": "Adds a Quick notes entry to the DSH left sidebar: an auto-saving scratchpad that keeps its text in the current browser, with copy and two-step clear.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Rocket2025",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Rocket2025/dsh-quick-notes.git"
+  },
+  "homepage": "https://github.com/Rocket2025/dsh-quick-notes#readme",
+  "bugs": {
+    "url": "https://github.com/Rocket2025/dsh-quick-notes/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cordis",
+    "notes",
+    "scratchpad",
+    "sidebar",
+    "ui"
+  ],
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0",
+    "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ]
+    }
+  }
+}

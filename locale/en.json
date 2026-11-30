@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Quick notes",
+    "description": "Adds a Quick notes icon to the left sidebar: a scratchpad for the current browser that saves as you type, with copy and clear actions. Text stays in this browser's local storage and is not sent anywhere or shared between browsers."
+  }
+}
